@@ -29,16 +29,225 @@ st.set_page_config(
     layout="wide",
 )
 
-st.title("📊 Student Performance Insight Assistant")
 
-st.write(
-    "Upload a class marks sheet, explore student performance, "
-    "and generate a personalised four-week study plan."
+# --------------------------------------------------
+# PROFESSIONAL COLOUR THEME
+# --------------------------------------------------
+
+st.markdown(
+    """
+    <style>
+    :root {
+        --navy: #172554;
+        --blue: #2563eb;
+        --purple: #7c3aed;
+        --teal: #0f9f9a;
+        --ink: #172033;
+        --muted: #64748b;
+    }
+
+    .stApp {
+        background:
+            radial-gradient(circle at 8% 4%, rgba(191, 219, 254, .55), transparent 28%),
+            radial-gradient(circle at 95% 12%, rgba(221, 214, 254, .55), transparent 30%),
+            linear-gradient(135deg, #f7faff 0%, #f5f3ff 48%, #f0fdfa 100%);
+        color: var(--ink);
+    }
+
+    [data-testid="stHeader"] {
+        background: rgba(255, 255, 255, 0.72);
+    }
+
+    [data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #172554 0%, #312e81 58%, #4338ca 100%);
+    }
+    [data-testid="stSidebar"] * {
+        color: #f8fafc !important;
+    }
+    [data-testid="stSidebar"] [data-testid="stAlert"] {
+        background: rgba(255,255,255,.12);
+        border: 1px solid rgba(255,255,255,.2);
+    }
+
+    .block-container {
+        max-width: 1440px;
+        padding-top: 2rem;
+        padding-bottom: 3rem;
+    }
+
+    .hero-card {
+        padding: 2.2rem 2.5rem;
+        margin: .2rem 0 1rem 0;
+        border-radius: 26px;
+        color: white;
+        background: linear-gradient(115deg, #172554 0%, #4338ca 58%, #7c3aed 100%);
+        box-shadow: 0 18px 45px rgba(49, 46, 129, .20);
+        position: relative;
+        overflow: hidden;
+    }
+    .hero-card:after {
+        content: "";
+        position: absolute;
+        width: 260px;
+        height: 260px;
+        right: -65px;
+        top: -110px;
+        border-radius: 50%;
+        background: rgba(255,255,255,.10);
+    }
+    .hero-eyebrow {
+        font-size: .76rem;
+        letter-spacing: .16em;
+        font-weight: 800;
+        color: #c7d2fe;
+        margin-bottom: .7rem;
+    }
+    .hero-card h1 {
+        color: white !important;
+        font-size: clamp(2rem, 4vw, 3.15rem);
+        line-height: 1.08;
+        font-weight: 800;
+        margin: 0 0 .8rem 0;
+    }
+    .hero-card p {
+        color: #e0e7ff;
+        font-size: 1.05rem;
+        max-width: 720px;
+        margin-bottom: 1.1rem;
+    }
+    .hero-pill {
+        display: inline-block;
+        border: 1px solid rgba(255,255,255,.35);
+        background: rgba(255,255,255,.13);
+        border-radius: 999px;
+        padding: .42rem .85rem;
+        font-size: .83rem;
+        font-weight: 650;
+    }
+    .trust-note {
+        color: #334155;
+        background: rgba(255,255,255,.82);
+        border: 1px solid #dbeafe;
+        border-left: 5px solid #0f9f9a;
+        border-radius: 12px;
+        padding: .85rem 1rem;
+        margin: .7rem 0 1.5rem 0;
+        font-size: .92rem;
+    }
+
+    h2, h3 {
+        color: #1e2b55 !important;
+        font-weight: 750 !important;
+    }
+    [data-testid="stMetric"] {
+        background: linear-gradient(145deg, #ffffff 0%, #eef2ff 100%);
+        border: 1px solid #dbeafe;
+        border-radius: 18px;
+        padding: 1rem 1.15rem;
+        box-shadow: 0 8px 22px rgba(30, 64, 175, .07);
+    }
+    [data-testid="stMetricLabel"] {
+        color: #475569 !important;
+        font-weight: 650;
+    }
+    [data-testid="stMetricValue"] {
+        color: #312e81 !important;
+        font-weight: 800;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        background: rgba(255,255,255,.88);
+        border: 1px solid #e0e7ff;
+        border-radius: 17px;
+        box-shadow: 0 7px 20px rgba(30, 64, 175, .05);
+    }
+    [data-testid="stDataFrame"], [data-testid="stTable"] {
+        border: 1px solid #dbeafe;
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    .stButton > button, .stDownloadButton > button {
+        border: 0;
+        border-radius: 12px;
+        color: white;
+        font-weight: 700;
+        background: linear-gradient(100deg, #2563eb 0%, #6d28d9 100%);
+        box-shadow: 0 7px 18px rgba(79, 70, 229, .18);
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .stButton > button:hover, .stDownloadButton > button:hover {
+        color: white;
+        border: 0;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(79, 70, 229, .27);
+    }
+    [data-testid="stFileUploader"] {
+        background: rgba(255,255,255,.78);
+        border: 1px dashed #818cf8;
+        border-radius: 16px;
+        padding: .5rem;
+    }
+    [data-testid="stAlert"] {
+        border-radius: 13px;
+    }
+    [data-baseweb="select"] > div {
+        border-radius: 11px;
+        border-color: #c7d2fe;
+        background: rgba(255,255,255,.92);
+    }
+    .week-label {
+        display: inline-block;
+        color: #4338ca;
+        background: #eef2ff;
+        border-radius: 999px;
+        padding: .28rem .7rem;
+        font-size: .76rem;
+        font-weight: 800;
+        letter-spacing: .06em;
+        margin-bottom: .55rem;
+    }
+    .week-subject {
+        color: #172554;
+        font-size: 1.08rem;
+        font-weight: 800;
+        margin-bottom: .55rem;
+    }
+    .week-task {
+        color: #475569;
+        font-size: .91rem;
+        line-height: 1.5;
+        padding: .42rem .55rem;
+        margin: .25rem 0;
+        background: #f8fafc;
+        border-radius: 9px;
+    }
+    @media (max-width: 700px) {
+        .hero-card { padding: 1.5rem; }
+        .block-container { padding-left: 1rem; padding-right: 1rem; }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
 )
 
-st.caption(
-    "All marks, totals, averages and filters are calculated "
-    "using Pandas, not by the AI."
+st.markdown(
+    """
+    <div class="hero-card">
+        <div class="hero-eyebrow">GENERATIVE AI • STUDENT ANALYTICS</div>
+        <h1>📊 Student Performance<br>Insight Assistant</h1>
+        <p>Turn classroom marks into meaningful insights and personalised
+        four-week learning plans.</p>
+        <div class="hero-pill">✦ Powered by Pandas + Groq AI</div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
+
+st.markdown(
+    '<div class="trust-note">🔒 All marks, totals, averages and filters are '
+    'calculated using Pandas. Groq AI is used only to generate study plans.</div>',
+    unsafe_allow_html=True,
 )
 
 
@@ -718,11 +927,29 @@ if (
         lambda tasks: " • ".join(tasks)
     )
 
-    st.dataframe(
-        plan_df,
-        use_container_width=True,
-        hide_index=True,
-    )
+    st.markdown("### Your four-week learning roadmap")
+    week_columns = st.columns(2)
+
+    for index, week in enumerate(plan["study_plan"]):
+        with week_columns[index % 2]:
+            with st.container(border=True):
+                st.markdown(
+                    f'<div class="week-label">WEEK {week["week"]}</div>'
+                    f'<div class="week-subject">📘 {week["focus_subject"]}</div>',
+                    unsafe_allow_html=True,
+                )
+                for task in week["tasks"]:
+                    st.markdown(
+                        f'<div class="week-task">✓ {task}</div>',
+                        unsafe_allow_html=True,
+                    )
+
+    with st.expander("View study plan in table format"):
+        st.dataframe(
+            plan_df,
+            use_container_width=True,
+            hide_index=True,
+        )
 
     # Download as CSV
     st.download_button(
