@@ -1,301 +1,61 @@
 student_id,name,subject,internal_marks,external_marks,attendance_pct
-S001,Student 01,Mathematics,15,30,80
-S001,Student 01,Physics,19,26,71
-S001,Student 01,Chemistry,25,39,70
-S001,Student 01,English,25,35,67
-S001,Student 01,Computer Science,15,24,78
-S002,Student 02,Mathematics,27,47,66
-S002,Student 02,Physics,28,34,99
-S002,Student 02,Chemistry,25,35,93
-S002,Student 02,English,29,36,65
-S002,Student 02,Computer Science,31,33,92
-S003,Student 03,Mathematics,26,37,78
-S003,Student 03,Physics,35,43,71
-S003,Student 03,Chemistry,23,45,71
-S003,Student 03,English,28,44,81
-S003,Student 03,Computer Science,34,34,94
-S004,Student 04,Mathematics,21,24,100
-S004,Student 04,Physics,20,42,88
-S004,Student 04,Chemistry,24,28,69
-S004,Student 04,English,16,29,83
-S004,Student 04,Computer Science,16,29,71
-S005,Student 05,Mathematics,28,50,88
-S005,Student 05,Physics,27,47,87
-S005,Student 05,Chemistry,27,44,69
-S005,Student 05,English,34,56,75
-S005,Student 05,Computer Science,32,43,75
-S006,Student 06,Mathematics,32,47,100
-S006,Student 06,Physics,30,49,68
-S006,Student 06,Chemistry,29,40,85
-S006,Student 06,English,33,47,69
-S006,Student 06,Computer Science,29,57,85
-S007,Student 07,Mathematics,28,42,90
-S007,Student 07,Physics,29,41,74
-S007,Student 07,Chemistry,22,31,80
-S007,Student 07,English,30,44,99
-S007,Student 07,Computer Science,22,45,92
-S008,Student 08,Mathematics,29,43,73
-S008,Student 08,Physics,33,51,70
-S008,Student 08,Chemistry,36,37,72
-S008,Student 08,English,27,56,75
-S008,Student 08,Computer Science,36,49,69
-S009,Student 09,Mathematics,30,55,94
-S009,Student 09,Physics,33,44,100
-S009,Student 09,Chemistry,24,39,99
-S009,Student 09,English,37,44,86
-S009,Student 09,Computer Science,25,45,92
-S010,Student 10,Mathematics,24,25,81
-S010,Student 10,Physics,26,30,97
-S010,Student 10,Chemistry,18,45,84
-S010,Student 10,English,28,41,77
-S010,Student 10,Computer Science,19,36,75
-S011,Student 11,Mathematics,28,60,85
-S011,Student 11,Physics,36,42,72
-S011,Student 11,Chemistry,33,51,80
-S011,Student 11,English,29,49,70
-S011,Student 11,Computer Science,29,57,69
-S012,Student 12,Mathematics,18,39,100
-S012,Student 12,Physics,19,32,98
-S012,Student 12,Chemistry,25,37,78
-S012,Student 12,English,25,30,84
-S012,Student 12,Computer Science,22,44,88
-S013,Student 13,Mathematics,34,53,72
-S013,Student 13,Physics,30,46,69
-S013,Student 13,Chemistry,31,39,100
-S013,Student 13,English,30,57,79
-S013,Student 13,Computer Science,26,41,68
-S014,Student 14,Mathematics,20,29,86
-S014,Student 14,Physics,21,44,80
-S014,Student 14,Chemistry,23,43,78
-S014,Student 14,English,28,32,95
-S014,Student 14,Computer Science,22,43,91
-S015,Student 15,Mathematics,19,30,92
-S015,Student 15,Physics,24,40,91
-S015,Student 15,Chemistry,25,28,71
-S015,Student 15,English,19,39,86
-S015,Student 15,Computer Science,30,30,80
-S016,Student 16,Mathematics,21,44,93
-S016,Student 16,Physics,21,40,76
-S016,Student 16,Chemistry,22,41,80
-S016,Student 16,English,20,41,100
-S016,Student 16,Computer Science,19,28,99
-S017,Student 17,Mathematics,13,25,75
-S017,Student 17,Physics,19,33,95
-S017,Student 17,Chemistry,15,30,68
-S017,Student 17,English,15,30,65
-S017,Student 17,Computer Science,18,26,94
-S018,Student 18,Mathematics,27,48,96
-S018,Student 18,Physics,24,37,83
-S018,Student 18,Chemistry,24,32,99
-S018,Student 18,English,22,41,68
-S018,Student 18,Computer Science,21,49,95
-S019,Student 19,Mathematics,36,47,68
-S019,Student 19,Physics,37,44,76
-S019,Student 19,Chemistry,29,60,69
-S019,Student 19,English,39,49,90
-S019,Student 19,Computer Science,29,60,80
-S020,Student 20,Mathematics,22,21,91
-S020,Student 20,Physics,24,37,98
-S020,Student 20,Chemistry,18,27,78
-S020,Student 20,English,24,29,80
-S020,Student 20,Computer Science,17,31,73
-S021,Student 21,Mathematics,28,41,69
-S021,Student 21,Physics,22,45,71
-S021,Student 21,Chemistry,22,48,78
-S021,Student 21,English,30,39,73
-S021,Student 21,Computer Science,26,33,80
-S022,Student 22,Mathematics,27,39,93
-S022,Student 22,Physics,32,43,98
-S022,Student 22,Chemistry,23,51,84
-S022,Student 22,English,34,37,73
-S022,Student 22,Computer Science,27,37,71
-S023,Student 23,Mathematics,20,33,78
-S023,Student 23,Physics,28,34,78
-S023,Student 23,Chemistry,26,44,81
-S023,Student 23,English,25,39,81
-S023,Student 23,Computer Science,16,26,92
-S024,Student 24,Mathematics,20,30,86
-S024,Student 24,Physics,33,34,81
-S024,Student 24,Chemistry,22,44,100
-S024,Student 24,English,32,43,100
-S024,Student 24,Computer Science,20,33,69
-S025,Student 25,Mathematics,24,25,88
-S025,Student 25,Physics,26,41,74
-S025,Student 25,Chemistry,22,28,67
-S025,Student 25,English,21,35,67
-S025,Student 25,Computer Science,21,30,80
-S026,Student 26,Mathematics,20,39,91
-S026,Student 26,Physics,25,26,80
-S026,Student 26,Chemistry,17,27,91
-S026,Student 26,English,16,27,86
-S026,Student 26,Computer Science,27,35,80
-S027,Student 27,Mathematics,22,33,89
-S027,Student 27,Physics,21,45,79
-S027,Student 27,Chemistry,23,44,87
-S027,Student 27,English,25,37,79
-S027,Student 27,Computer Science,20,36,90
-S028,Student 28,Mathematics,26,35,82
-S028,Student 28,Physics,28,53,97
-S028,Student 28,Chemistry,28,50,86
-S028,Student 28,English,23,36,81
-S028,Student 28,Computer Science,24,51,81
-S029,Student 29,Mathematics,14,38,92
-S029,Student 29,Physics,19,29,92
-S029,Student 29,Chemistry,22,35,72
-S029,Student 29,English,20,37,77
-S029,Student 29,Computer Science,17,20,92
-S030,Student 30,Mathematics,20,35,77
-S030,Student 30,Physics,18,31,69
-S030,Student 30,Chemistry,22,28,85
-S030,Student 30,English,23,21,84
-S030,Student 30,Computer Science,20,27,91
-S031,Student 31,Mathematics,28,42,100
-S031,Student 31,Physics,25,39,91
-S031,Student 31,Chemistry,32,45,76
-S031,Student 31,English,32,51,84
-S031,Student 31,Computer Science,28,50,65
-S032,Student 32,Mathematics,25,37,92
-S032,Student 32,Physics,34,49,85
-S032,Student 32,Chemistry,28,45,93
-S032,Student 32,English,32,37,97
-S032,Student 32,Computer Science,28,36,70
-S033,Student 33,Mathematics,29,51,86
-S033,Student 33,Physics,23,38,84
-S033,Student 33,Chemistry,24,37,74
-S033,Student 33,English,22,32,80
-S033,Student 33,Computer Science,28,50,69
-S034,Student 34,Mathematics,32,59,77
-S034,Student 34,Physics,38,51,96
-S034,Student 34,Chemistry,32,46,74
-S034,Student 34,English,37,39,71
-S034,Student 34,Computer Science,38,52,79
-S035,Student 35,Mathematics,29,41,94
-S035,Student 35,Physics,18,42,80
-S035,Student 35,Chemistry,18,39,73
-S035,Student 35,English,30,39,98
-S035,Student 35,Computer Science,25,44,85
-S036,Student 36,Mathematics,35,55,92
-S036,Student 36,Physics,35,53,75
-S036,Student 36,Chemistry,37,54,93
-S036,Student 36,English,31,46,82
-S036,Student 36,Computer Science,38,55,96
-S037,Student 37,Mathematics,23,42,69
-S037,Student 37,Physics,31,37,80
-S037,Student 37,Chemistry,23,38,85
-S037,Student 37,English,28,30,73
-S037,Student 37,Computer Science,21,35,89
-S038,Student 38,Mathematics,27,30,69
-S038,Student 38,Physics,23,37,86
-S038,Student 38,Chemistry,24,38,91
-S038,Student 38,English,17,30,91
-S038,Student 38,Computer Science,22,42,66
-S039,Student 39,Mathematics,31,36,87
-S039,Student 39,Physics,29,48,91
-S039,Student 39,Chemistry,32,53,79
-S039,Student 39,English,32,43,82
-S039,Student 39,Computer Science,30,51,66
-S040,Student 40,Mathematics,29,48,75
-S040,Student 40,Physics,32,40,99
-S040,Student 40,Chemistry,24,48,66
-S040,Student 40,English,26,56,92
-S040,Student 40,Computer Science,26,50,76
-S041,Student 41,Mathematics,17,31,85
-S041,Student 41,Physics,17,33,85
-S041,Student 41,Chemistry,18,31,82
-S041,Student 41,English,26,32,81
-S041,Student 41,Computer Science,14,34,66
-S042,Student 42,Mathematics,18,26,69
-S042,Student 42,Physics,26,39,67
-S042,Student 42,Chemistry,25,19,80
-S042,Student 42,English,17,19,74
-S042,Student 42,Computer Science,16,23,95
-S043,Student 43,Mathematics,24,28,94
-S043,Student 43,Physics,27,30,88
-S043,Student 43,Chemistry,17,41,72
-S043,Student 43,English,28,27,84
-S043,Student 43,Computer Science,16,40,66
-S044,Student 44,Mathematics,30,43,90
-S044,Student 44,Physics,33,37,69
-S044,Student 44,Chemistry,30,51,80
-S044,Student 44,English,23,40,72
-S044,Student 44,Computer Science,33,49,67
-S045,Student 45,Mathematics,31,47,88
-S045,Student 45,Physics,25,50,86
-S045,Student 45,Chemistry,23,47,96
-S045,Student 45,English,25,47,88
-S045,Student 45,Computer Science,33,48,74
-S046,Student 46,Mathematics,27,53,82
-S046,Student 46,Physics,35,54,95
-S046,Student 46,Chemistry,32,50,82
-S046,Student 46,English,31,44,70
-S046,Student 46,Computer Science,29,51,80
-S047,Student 47,Mathematics,35,58,89
-S047,Student 47,Physics,32,39,96
-S047,Student 47,Chemistry,31,44,96
-S047,Student 47,English,30,50,81
-S047,Student 47,Computer Science,31,47,82
-S048,Student 48,Mathematics,20,24,70
-S048,Student 48,Physics,16,31,96
-S048,Student 48,Chemistry,20,25,95
-S048,Student 48,English,23,33,93
-S048,Student 48,Computer Science,24,18,70
-S049,Student 49,Mathematics,24,43,80
-S049,Student 49,Physics,26,49,88
-S049,Student 49,Chemistry,28,48,98
-S049,Student 49,English,27,44,100
-S049,Student 49,Computer Science,26,42,94
-S050,Student 50,Mathematics,24,38,79
-S050,Student 50,Physics,22,36,85
-S050,Student 50,Chemistry,21,47,76
-S050,Student 50,English,24,36,95
-S050,Student 50,Computer Science,24,48,98
-S051,Student 51,Mathematics,22,37,83
-S051,Student 51,Physics,25,42,76
-S051,Student 51,Chemistry,25,31,99
-S051,Student 51,English,24,39,67
-S051,Student 51,Computer Science,21,48,83
-S052,Student 52,Mathematics,26,39,71
-S052,Student 52,Physics,17,42,83
-S052,Student 52,Chemistry,23,39,93
-S052,Student 52,English,22,29,68
-S052,Student 52,Computer Science,20,39,72
-S053,Student 53,Mathematics,20,36,69
-S053,Student 53,Physics,24,41,68
-S053,Student 53,Chemistry,16,25,84
-S053,Student 53,English,16,28,72
-S053,Student 53,Computer Science,22,34,79
-S054,Student 54,Mathematics,34,56,93
-S054,Student 54,Physics,33,60,92
-S054,Student 54,Chemistry,32,60,68
-S054,Student 54,English,38,45,78
-S054,Student 54,Computer Science,38,48,81
-S055,Student 55,Mathematics,16,28,76
-S055,Student 55,Physics,23,23,75
-S055,Student 55,Chemistry,14,34,93
-S055,Student 55,English,26,40,95
-S055,Student 55,Computer Science,18,22,79
-S056,Student 56,Mathematics,32,40,94
-S056,Student 56,Physics,23,38,81
-S056,Student 56,Chemistry,33,51,77
-S056,Student 56,English,28,34,99
-S056,Student 56,Computer Science,24,51,74
-S057,Student 57,Mathematics,22,32,68
-S057,Student 57,Physics,23,39,83
-S057,Student 57,Chemistry,27,33,94
-S057,Student 57,English,32,39,90
-S057,Student 57,Computer Science,24,46,99
-S058,Student 58,Mathematics,34,42,67
-S058,Student 58,Physics,34,50,81
-S058,Student 58,Chemistry,27,42,79
-S058,Student 58,English,38,58,66
-S058,Student 58,Computer Science,39,48,67
-S059,Student 59,Mathematics,24,41,93
-S059,Student 59,Physics,22,30,92
-S059,Student 59,Chemistry,27,40,70
-S059,Student 59,English,25,36,91
-S059,Student 59,Computer Science,22,35,71
-S060,Student 60,Mathematics,22,38,96
-S060,Student 60,Physics,22,37,100
-S060,Student 60,Chemistry,17,39,70
-S060,Student 60,English,23,33,85
-S060,Student 60,Computer Science,18,37,97
+S001,Aarav,Mathematics,35,52,92
+S001,Aarav,Physics,32,48,92
+S001,Aarav,Chemistry,36,54,92
+S001,Aarav,English,38,55,92
+S001,Aarav,Computer Science,39,58,92
+S002,Diya,Mathematics,28,42,86
+S002,Diya,Physics,30,45,86
+S002,Diya,Chemistry,31,47,86
+S002,Diya,English,35,50,86
+S002,Diya,Computer Science,37,56,86
+S003,Ishaan,Mathematics,22,35,78
+S003,Ishaan,Physics,25,38,78
+S003,Ishaan,Chemistry,27,40,78
+S003,Ishaan,English,30,44,78
+S003,Ishaan,Computer Science,33,49,78
+S004,Meera,Mathematics,38,57,96
+S004,Meera,Physics,37,55,96
+S004,Meera,Chemistry,39,58,96
+S004,Meera,English,38,56,96
+S004,Meera,Computer Science,40,59,96
+S005,Kabir,Mathematics,18,28,72
+S005,Kabir,Physics,21,32,72
+S005,Kabir,Chemistry,20,30,72
+S005,Kabir,English,26,39,72
+S005,Kabir,Computer Science,29,43,72
+S006,Ananya,Mathematics,33,50,91
+S006,Ananya,Physics,35,52,91
+S006,Ananya,Chemistry,34,51,91
+S006,Ananya,English,37,54,91
+S006,Ananya,Computer Science,36,55,91
+S007,Vihaan,Mathematics,26,40,83
+S007,Vihaan,Physics,28,42,83
+S007,Vihaan,Chemistry,24,36,83
+S007,Vihaan,English,32,46,83
+S007,Vihaan,Computer Science,34,50,83
+S008,Sara,Mathematics,30,46,89
+S008,Sara,Physics,31,47,89
+S008,Sara,Chemistry,33,49,89
+S008,Sara,English,36,53,89
+S008,Sara,Computer Science,38,57,89
+S009,Reyansh,Mathematics,15,24,68
+S009,Reyansh,Physics,19,29,68
+S009,Reyansh,Chemistry,22,33,68
+S009,Reyansh,English,25,37,68
+S009,Reyansh,Computer Science,27,41,68
+S010,Nila,Mathematics,36,54,95
+S010,Nila,Physics,34,51,95
+S010,Nila,Chemistry,37,55,95
+S010,Nila,English,39,57,95
+S010,Nila,Computer Science,38,58,95
+S011,Advik,Mathematics,29,44,84
+S011,Advik,Physics,27,41,84
+S011,Advik,Chemistry,30,45,84
+S011,Advik,English,33,48,84
+S011,Advik,Computer Science,35,52,84
+S012,Tara,Mathematics,24,37,80
+S012,Tara,Physics,26,39,80
+S012,Tara,Chemistry,28,42,80
+S012,Tara,English,31,45,80
+S012,Tara,Computer Science,32,48,80
