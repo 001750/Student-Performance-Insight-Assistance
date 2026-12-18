@@ -1,1 +1,2 @@
-Optional automated checks. Install pytest with `pip install pytest`, then run `pytest -q` from the project root. These checks do not replace the 10+ manual application test inputs required by the assignment.
+pip install pytest
+pytest -q
