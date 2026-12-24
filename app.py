@@ -1,4 +1,4 @@
-
+import html
 import json
 import os
 import re
@@ -933,14 +933,19 @@ if (
     for index, week in enumerate(plan["study_plan"]):
         with week_columns[index % 2]:
             with st.container(border=True):
+                # Escape dynamic values before inserting them into HTML.
+                # This prevents model- or dataset-provided text from being
+                # interpreted as HTML by the browser.
+                safe_focus_subject = html.escape(str(week["focus_subject"]))
                 st.markdown(
                     f'<div class="week-label">WEEK {week["week"]}</div>'
-                    f'<div class="week-subject">📘 {week["focus_subject"]}</div>',
+                    f'<div class="week-subject">📘 {safe_focus_subject}</div>',
                     unsafe_allow_html=True,
                 )
                 for task in week["tasks"]:
+                    safe_task = html.escape(str(task))
                     st.markdown(
-                        f'<div class="week-task">✓ {task}</div>',
+                        f'<div class="week-task">✓ {safe_task}</div>',
                         unsafe_allow_html=True,
                     )
 
