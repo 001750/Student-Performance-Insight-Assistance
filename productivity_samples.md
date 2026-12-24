@@ -60,7 +60,7 @@ https://student-performance-insight-assistance-4wdxauodu5pxgcjl5gcpb4.streamlit.
 Thank you for your guidance and support throughout this learning process.
 
 Yours sincerely,  
-Harini Arunachalaraj  
+Harini A 
 B.E. Aeronautical Engineering  
 Sathyabama Institute of Science and Technology
 
@@ -72,7 +72,7 @@ Sathyabama Institute of Science and Technology
 
 **AI-01: Student Performance Insight Assistant**
 
-- Student name: Harini Arunachalaraj
+- Student name: Harini A
 - Course: B.E. Aeronautical Engineering
 - Institution: Sathyabama Institute of Science and Technology
 - Training: Generative AI – T.I.M.E. Chennai
