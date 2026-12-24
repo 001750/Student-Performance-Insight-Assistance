@@ -85,9 +85,8 @@ The project has also encouraged me to continue improving my technical skills and
 
 ---
 
-**Student:** Harini Arunachalaraj  
+**Student:** Harini A 
 **Course:** B.E. Aeronautical Engineering  
 **Institution:** Sathyabama Institute of Science and Technology  
 **Training:** Generative AI – T.I.M.E. Chennai
 
-*Note: This reflection is a draft based on the project work documented so far. Before submission, review it and edit any statements that do not accurately describe your own experience or completed testing.*
