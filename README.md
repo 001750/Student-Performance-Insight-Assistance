@@ -5,9 +5,7 @@ The Student Performance Insight Assistant is a Generative AI-powered application
 
 The application uses student marks data to identify academic strengths and weaknesses, understand subject-wise performance, and generate personalised study plans using AI. It helps students understand their performance and make better decisions to improve their academic results.
 
-Student Information
-
-Name: Harini Arunachalaraj
+Name: Harini A
 
 Course: B.E. Aeronautical Engineering
 
@@ -164,6 +162,6 @@ Conclusion
 
 The Student Performance Insight Assistant demonstrates how Generative AI can be integrated with Python-based applications to support academic performance analysis and personalised learning. This project helped me develop practical skills in prompt engineering, AI integration, data analysis and application development.
 
-Developed by: Harini Arunachalaraj
+Developed by: Harini A
 Programme: Generative AI Training – T.I.M.E. Chennai
 Project: AI-01 – Student Performance Insight Assistant
