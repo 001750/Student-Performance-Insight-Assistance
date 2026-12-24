@@ -1,5 +1,4 @@
 Student Performance Insight Assistant
-
 Project Overview
 
 The Student Performance Insight Assistant is a Generative AI-powered application designed to analyse student academic performance and provide personalised insights and recommendations for improvement.
